@@ -7,35 +7,67 @@
 </head>
 <body>
     <h1>Forms Page</h1>
-    <h1><a href="../index.html">Return To Main Page</a></h1>
-    <h3>Timing</h3>
+    
+    
+    <form action="" method="get/post">
+        
+    
+ <p> 
+    Full Name:
+    <br>
+    <input required type="text" name="fname" placeholder="Full Name"></p>
+ <p>Last Name: <br>
+    <input id="Ln" type="text" name="lname" placeholder="Last Name">
+</p>
+<p>Date of Birth: <br>
+    <input type="date">
+</p>
+<p>Do you have Laptop?</p>
+<input type="radio" id="yes-radio" name="Laptop" value="yes">
+<label for="yes-radio">yes</label>
+<br>
+<input type="radio" id="no-radio" name="Laptop" value="No">
+<label for="no-radio">no</label>
+<h3>----Course Selection----</h3>
+<p>
+    <input type="checkbox" value="webdev" name="course">Web Development
+</p>
+<p>
+    <input type="checkbox" value="appdev" name="course">App Development
+</p>
+<p>
+    <input type="checkbox" value="Graphic Design" name="course">Graphic Designing
+</p>
+<h3>Timing</h3>
     <p>
         <select name="timing">
+            <option value="">--Timing--</option>
             <option value="timing">1 to 3</option>
             <option value="timing">2 to 3</option>
-            <option value="timing"> 5 to </option>
+            <option value="timing"> 5 to 9 </option>
 
         </select>
 
     </p>
-    <form action="" method="get/post">
- <p> 
-    email:
-    <br>
-    <input required type="email" name="email" placeholder="email address" size="101" maxlength="15"></p>
- <p><input id="pass-inp" type="password" name="password" placeholder="password"></p>
-<p>Date: <br><input type="date"></p>
-<p>Do you have Laptop?</p>
-<input type="radio" checked id="yes-radio" name="Laptop" value="yes">
-<label for="yes-radio">yes</label>
-<br>
-<input type="radio" checked id="no-radio" name="Laptop" value="No">
-<label for="no-radio">no</label>
+    <p>
+            <input type="submit" name="submit" value="submit">
+        </p>
+    <fieldset>
+            <legend>contacts</legend>
+
+            <p>
+                <input type="text" placeholder="email"><br>
+                <input type="text" placeholder="phone"><br>
+                <input type="text" placeholder="address">
+            </p>
+        </fieldset>
+        
 
 
 
 
     </form>
+    <h1><a href="../index.html">Return To Main Page</a></h1>
 
 </body>
 </html>
